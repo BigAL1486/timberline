@@ -13,7 +13,7 @@ A photoreal hunting game that runs in the browser. Walk three mountain valleys, 
 
 Twelve levels, free hunts, an arcade mode, a clay range and a lodge for the trophies. Made with Claude Opus 5.6: WebGL2, three.js and custom GLSL, models built in Blender from code, and sound synthesised in the browser. Nothing is fetched from other sites while it runs.
 
-The first visit downloads about 100 MB, so start it on Wi-Fi.
+The menu and a first hunt download about 130 MB, so start it on Wi-Fi.
 
 ## Controls
 
