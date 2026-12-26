@@ -5,12 +5,24 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
 <title>TIMBERLINE</title>
-<style>html,body{touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;background:#0b0d10;height:100%;margin:0;overflow:hidden}canvas{width:100vw;height:100vh;display:block}#gl{width:100%;height:100%;position:fixed;inset:0}</style>
-  <script type="module" crossorigin src="./app/play-CaeXgYR1.js"></script>
-  <link rel="modulepreload" crossorigin href="./app/preload-helper-Bbh0mhmX.js">
+<script>/* the program itself did not come (the line broke, or this page is older than the files on the host): say so instead of staying black */
+addEventListener('error', function (e) {
+  var s = e.target, d, b; if (!s || s.tagName !== 'SCRIPT' || s.type !== 'module' /* not a script that a host or an extension has added */ || document.getElementById('gone')) return;
+  d = document.createElement('div'); d.id = 'gone'; d.setAttribute('role', 'alert'); d.style.cssText = 'position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:22px;padding:8vw;text-align:center;background:#0b0d10;color:#f3ecdd;font:600 24px/1.35 sans-serif';
+  d.textContent = 'TIMBERLINE did not load.'; b = document.createElement('button'); b.textContent = 'Try again'; b.style.cssText = 'border:0;padding:14px 30px;background:#ff7a24;color:#14100a;font:inherit;font-weight:700;cursor:pointer'; b.onclick = function () { location.reload(); }; d.appendChild(b); (document.body || document.documentElement).appendChild(d);
+}, true);</script>
+<style>html,body{touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;background:#0b0d10;height:100%;margin:0;overflow:hidden}canvas{width:100vw;height:100vh;display:block}#gl{width:100%;height:100%;position:fixed;inset:0}#first{background:#0b0d10;transition:opacity .9s;position:fixed;inset:0}#first img{object-fit:cover;width:100%;height:100%;display:block}</style>
+  <script type="module" crossorigin src="./app/play-DFrT3MUu.js"></script>
+  <link rel="modulepreload" crossorigin href="./app/preload-helper-B9-ejboT.js">
+  <link rel="modulepreload" crossorigin href="./app/main-DUhTmflr.js">
+  <link rel="modulepreload" crossorigin href="./app/phone-DRUBes0y.js">
+  <link rel="modulepreload" crossorigin href="./app/preload-helper-B9-ejboT.js">
 </head>
 <body>
 <canvas id="gl"></canvas>
+<div id="first"><img alt="" fetchpriority="high"></div>
+<script>/* a picture at once, long before the program is here; the valley of the next hunt was written down last time (src/ui/first.js) */
+(function () { var q = new URLSearchParams(location.search), s = q.get('home'), f = document.getElementById('first'); if (q.has('level') || q.has('stage')) { f.remove(); return; } try { if (s === null) s = JSON.parse(localStorage.getItem('timberline.home')); } catch (e) { /* no storage */ } f.firstChild.src = 'home' + (/^[0-5]$/.test(s) ? s : 0) + '.webp'; })();</script>
 <noscript><p style="font:600 20px sans-serif;color:#f3ecdd;text-align:center;margin-top:40vh">TIMBERLINE needs JavaScript.</p></noscript>
 <script nomodule>document.body.innerHTML = '<p style="font:600 20px sans-serif;color:#f3ecdd;text-align:center;margin-top:40vh">TIMBERLINE needs a newer browser.</p>';</script>
 </body>
