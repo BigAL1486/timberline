@@ -13,7 +13,7 @@ A photoreal hunting game that runs in the browser. Walk four home valleys, a sav
 | ![A whitetail buck in the hardwoods](docs/shots/hardwoods.jpg) | ![A gemsbok on the savanna](docs/shots/savanna.jpg) |
 | ![An old boar in the stone desert](docs/shots/desert.jpg) | |
 
-46 hunts, free hunts, an arcade mode, a clay range and a lodge for the trophies. Ten guns, from a lever rifle to a compound bow, a revolver, a modular rifle and a long range rifle, with sights, barrels, stocks and finishes to change at the workbench. Made with Claude Opus 5.6: WebGL2, three.js and custom GLSL, models built in Blender from code, and sound synthesised in the browser. Nothing is fetched from other sites while it runs.
+46 hunts, free hunts, an arcade mode, a clay range and a lodge for the trophies. Ten guns, from a lever rifle to a compound bow, a revolver, a modular rifle and a long range rifle, with sights, barrels, stocks and finishes to change at the workbench. Made with Claude Opus 5.6: WebGL2, three.js and custom GLSL, models built in Blender from code, and sound synthesised in the browser, except the elk bugle: that is a real recording by the U.S. National Park Service. Nothing is fetched from other sites while it runs.
 
 The menu and a first hunt download about 70 MB on a computer and 30 MB on a phone, so start it on Wi-Fi.
 
