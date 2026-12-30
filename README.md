@@ -10,7 +10,7 @@ Works on a computer or a phone. Best on a computer with the sound on.
 
 - **6 valleys:** mountain meadows, a high ridge, deep snow, autumn hardwoods, savanna and red desert
 - **23 animals:** elk, moose, bighorn rams, whitetails, gemsbok, ducks, pheasants and more
-- **46 hunts**, plus free hunting, an arcade mode and a clay range
+- **48 hunts**, plus free hunting, an arcade mode and a clay range
 - **10 guns and bows**, with a workbench for sights, barrels, stocks and finishes
 
 | | |
