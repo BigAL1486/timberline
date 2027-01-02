@@ -9,8 +9,8 @@ Works on a computer or a phone. Best on a computer with the sound on.
 [![A bull elk in the morning mist](docs/shots/share.jpg)](https://bigal1486.github.io/timberline/)
 
 - **6 valleys:** mountain meadows, a high ridge, deep snow, autumn hardwoods, savanna and red desert
-- **23 animals:** elk, moose, bighorn rams, whitetails, gemsbok, ducks, pheasants and more
-- **48 hunts**, plus free hunting, an arcade mode and a clay range
+- **25 animals:** elk, moose, bighorn rams, whitetails, gemsbok, ducks, pheasants and more
+- **58 hunts**, plus free hunting, an arcade mode and a clay range
 - **10 guns and bows**, with a workbench for sights, barrels, stocks and finishes
 
 | | |
